@@ -16,8 +16,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BKMExpressLiteSDK",
-      url: "https://entegrasyon-repo.bkmexpress.com.tr/repository/swift/iossdk/ios_lite_sdk/1.1.4.zip",
-      checksum: "dd4c9223aa982f7244d6c11cd4a781e1e47b8365a48a74b670fc9048ef55cc10"
+      url: "https://entegrasyon-repo.bkmexpress.com.tr/repository/swift/iossdk/ios_lite_sdk/1.1.7.zip",
+      checksum: "5bc03f8e6459316446e0f50e28b0e32ae03f9596fbd5aa95d0d14ca4d92df4f1"
     )
   ]
 )
